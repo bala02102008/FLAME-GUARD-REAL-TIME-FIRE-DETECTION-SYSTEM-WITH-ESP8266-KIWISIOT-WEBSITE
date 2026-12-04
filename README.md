@@ -53,7 +53,7 @@ The dashboard shows two things:
 - KiwisIoT Arduino Library
 - A free KiwisIoT account
 
-> New to KiwisIoT? Follow the [KiwisIoT Arduino Setup Guide](https://github.com/Kiwistron/KiwisIoT-Projects/tree/main/esp8266/kiwisiot-arduino-setup) first.
+
 
 ## 🔌 Circuit Connection
 
