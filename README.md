@@ -308,6 +308,3 @@ Flame Guard shows how a simple flame sensor and an ESP8266 can become a real-tim
 - [KiwisIoT Projects collection](https://github.com/Kiwistron/KiwisIoT-Projects)
 - [KiwisIoT Arduino Setup Guide](https://github.com/Kiwistron/KiwisIoT-Projects/tree/main/esp8266/kiwisiot-arduino-setup)
 
-## 📄 License
-
-This project is released under the [MIT License](LICENSE).
